@@ -4,11 +4,11 @@
 
 <table>
   <tr>
-    <td><a href="https://drive.google.com/YOUR-RESUME-LINK"><img src="assets/portal-resume.svg" alt="View resume" width="210"></a></td>
+    <td><a href="https://drive.google.com/file/d/1QVcbuSLw_Ei_tGEBjBlB-C3Y0TZM7EyP/view?usp=sharing"><img src="assets/portal-resume.svg" alt="View resume" width="210"></a></td>
     <td><a href="https://github.com/SanjayAJ05?tab=repositories"><img src="assets/portal-github.svg" alt="Open repositories" width="210"></a></td>
   </tr>
   <tr>
-    <td><a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="assets/portal-linkedin.svg" alt="Visit LinkedIn" width="210"></a></td>
+    <td><a href="https://www.linkedin.com/in/sanjay-a-j-b5bb672b6/"><img src="assets/portal-linkedin.svg" alt="Visit LinkedIn" width="210"></a></td>
     <td><a href="mailto:ajsanjay2005@gmail.com"><img src="assets/portal-email.svg" alt="Send email" width="210"></a></td>
   </tr>
 </table>
@@ -21,15 +21,17 @@
 
 <img src="assets/mission-select.svg" width="100%" alt="Selected projects: EvalVerse AI, Smart Freight AI, Online Exam System, Driving School Management">
 
+
 <p>
-  <a href="https://github.com/SanjayAJ05/EvalVerse-AI"><strong>EVALVERSE AI</strong></a>
+  <a href="https://github.com/SanjayAJ05/ruralpulse-ai"><strong>RURALPULSE AI</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/SanjayAJ05/Smart-Freight-Optimization"><strong>SMART FREIGHT AI</strong></a>
+  <a href="https://github.com/SanjayAJ05/driving_school_management_system"><strong>DRIVING SCHOOL MANAGEMENT SYSTEM</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/SanjayAJ05/Online-Examination-System"><strong>ONLINE EXAM</strong></a>
+  <a href="https://github.com/SanjayAJ05/ruralpulse"><strong>RURALPULSE</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/SanjayAJ05/Driving-School-Management"><strong>DRIVING SCHOOL</strong></a>
+  <a href="https://github.com/SanjayAJ05/Task_Tracker"><strong>TASK TRACKER</strong></a>
 </p>
+
 
 <br>
 
