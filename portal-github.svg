@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 130" width="420" height="130">
+  <style>
+    .px{font-family:'Courier New',Courier,monospace;font-weight:700}
+    @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+    @keyframes arrow{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+    .p{animation:pulse 2s ease-in-out infinite}
+    .a{animation:arrow .9s steps(2) infinite}
+  </style>
+  <rect x="4" y="4" width="412" height="122" rx="14" fill="#120e2c"/>
+  <rect class="p" x="4" y="4" width="412" height="122" rx="14" fill="none" stroke="#3ee6c1" stroke-width="4"/>
+  <rect x="22" y="25" width="80" height="80" rx="8" fill="#3ee6c1" opacity=".16"/>
+  <rect x="22" y="25" width="80" height="80" rx="8" fill="none" stroke="#3ee6c1" stroke-width="3"/>
+  <text x="62" y="78" text-anchor="middle" class="px" font-size="34" fill="#3ee6c1">{ }</text>
+  <text x="124" y="62" class="px" font-size="30" fill="#fff4d6" letter-spacing="3">REPOS</text>
+  <text x="124" y="92" class="px" font-size="15" fill="#3ee6c1" letter-spacing="2">OPEN INVENTORY</text>
+  <g class="a"><text x="384" y="76" text-anchor="middle" class="px" font-size="28" fill="#3ee6c1">▶</text></g>
+</svg>
