@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <style>
+    .px{font-family:'Courier New',Courier,monospace;font-weight:700}
+    @keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    @keyframes shine{0%,100%{opacity:.5}50%{opacity:1}}
+    .bar{transform-box:fill-box;transform-origin:left;animation:fill 1.6s ease-out both}
+    .b2{animation-delay:.2s}.b3{animation-delay:.4s}.b4{animation-delay:.6s}.b5{animation-delay:.8s}
+    @keyframes sweep{from{transform:translateX(0)}to{transform:translateX(500px)}}
+    .sweep{animation:sweep 2.4s linear infinite}
+    .shine{animation:shine 2s ease-in-out infinite}
+  </style>
+  <defs><clipPath id="c1"><rect x="40" y="110" width="430" height="16"/></clipPath><clipPath id="c2"><rect x="40" y="170" width="250" height="16"/></clipPath><clipPath id="c3"><rect x="40" y="230" width="437" height="16"/></clipPath><clipPath id="c4"><rect x="40" y="290" width="360" height="16"/></clipPath><clipPath id="c5"><rect x="40" y="350" width="470" height="16"/></clipPath></defs>
+  <rect width="1200" height="400" rx="18" fill="#120e2c"/>
+  <rect width="1200" height="400" rx="18" fill="none" stroke="#ffd23f" stroke-width="3"/>
+  <text x="40" y="50" class="px" font-size="22" fill="#ffd23f" letter-spacing="4">PLAYER STATS</text>
+  <text x="660" y="50" class="px" font-size="22" fill="#ffd23f" letter-spacing="4">TROPHY ROOM</text>
+  <line x1="620" y1="30" x2="620" y2="370" stroke="#2f2160" stroke-width="3"/>
+
+  <!-- stat bars -->
+  <g class="px" font-size="15">
+    <text x="40" y="100" fill="#fff4d6">LEETCODE</text><text x="580" y="100" text-anchor="end" fill="#3ee6c1">200 SOLVED</text>
+    <rect x="40" y="110" width="540" height="16" fill="#2f2160"/><rect x="40" y="110" width="430" height="16" fill="#3ee6c1"/><g clip-path="url(#c1)"><rect class="sweep" x="40" y="110" width="40" height="16" fill="#ffffff" opacity=".25"/></g>
+
+    <text x="40" y="160" fill="#fff4d6">GEEKSFORGEEKS</text><text x="580" y="160" text-anchor="end" fill="#ff5c8a">50 · INST RANK 238</text>
+    <rect x="40" y="170" width="540" height="16" fill="#2f2160"/><rect x="40" y="170" width="250" height="16" fill="#ff5c8a"/><g clip-path="url(#c2)"><rect class="sweep" x="40" y="170" width="40" height="16" fill="#ffffff" opacity=".25"/></g>
+
+    <text x="40" y="220" fill="#fff4d6">CGPA</text><text x="580" y="220" text-anchor="end" fill="#ffd23f">8.10 / 10</text>
+    <rect x="40" y="230" width="540" height="16" fill="#2f2160"/><rect x="40" y="230" width="437" height="16" fill="#ffd23f"/><g clip-path="url(#c3)"><rect class="sweep" x="40" y="230" width="40" height="16" fill="#ffffff" opacity=".25"/></g>
+
+    <text x="40" y="280" fill="#fff4d6">INTERNSHIPS</text><text x="580" y="280" text-anchor="end" fill="#a993ff">2 COMPLETED</text>
+    <rect x="40" y="290" width="540" height="16" fill="#2f2160"/><rect x="40" y="290" width="360" height="16" fill="#7c5cff"/><g clip-path="url(#c4)"><rect class="sweep" x="40" y="290" width="40" height="16" fill="#ffffff" opacity=".25"/></g>
+
+    <text x="40" y="340" fill="#fff4d6">CERTIFICATIONS</text><text x="580" y="340" text-anchor="end" fill="#4aa8ff">7 UNLOCKED</text>
+    <rect x="40" y="350" width="540" height="16" fill="#2f2160"/><rect x="40" y="350" width="470" height="16" fill="#4aa8ff"/><g clip-path="url(#c5)"><rect class="sweep" x="40" y="350" width="40" height="16" fill="#ffffff" opacity=".25"/></g>
+  </g>
+
+  <!-- trophies -->
+  <g class="px">
+    <g transform="translate(660 82)">
+      <rect width="500" height="76" rx="10" fill="#1a1440" stroke="#ffd23f" stroke-width="2"/>
+      <text class="shine" x="38" y="50" text-anchor="middle" font-size="30" fill="#ffd23f">1ST</text>
+      <text x="84" y="34" font-size="17" fill="#fff4d6">UI/UX HACKATHON</text>
+      <text x="84" y="58" font-size="13" fill="#c9b8ff">St. Joseph's College of Engineering</text>
+    </g>
+    <g transform="translate(660 170)">
+      <rect width="500" height="76" rx="10" fill="#1a1440" stroke="#ff9f5a" stroke-width="2"/>
+      <text class="shine" x="38" y="50" text-anchor="middle" font-size="30" fill="#ff9f5a">3RD</text>
+      <text x="84" y="34" font-size="17" fill="#fff4d6">TITANIUM TECHCEPTION</text>
+      <text x="84" y="58" font-size="13" fill="#c9b8ff">Coding + UI/UX innovation</text>
+    </g>
+    <g transform="translate(660 258)">
+      <rect width="500" height="76" rx="10" fill="#1a1440" stroke="#3ee6c1" stroke-width="2"/>
+      <text class="shine" x="38" y="50" text-anchor="middle" font-size="22" fill="#3ee6c1">FINAL</text>
+      <text x="84" y="34" font-size="17" fill="#fff4d6">TITANIUM 24HRS HACKATHON</text>
+      <text x="84" y="58" font-size="13" fill="#c9b8ff">Rajalakshmi Engineering College</text>
+    </g>
+    <text x="660" y="366" font-size="13" fill="#8f86c2">+ NPTEL IoT GOLD TOPPER · DESIGN TEAM LEAD, UIAUTOMISTIX</text>
+  </g>
+</svg>
